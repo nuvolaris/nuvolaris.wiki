@@ -22,7 +22,7 @@ Let's assume we want to deploy an Openwhisk action to be executed every hour. Th
 To deploy the action and instruct Nuvolaris to execute the action every 30 minutes we need to issue a command
 
 ```
-nuv action deploy repeated-action repeated-action.py -a cron "*/30 * * * *"
+nuv action create repeated-action repeated-action.py -a cron "*/30 * * * *"
 ```
 
 ### How to deploy a one shot execution action
@@ -30,7 +30,7 @@ nuv action deploy repeated-action repeated-action.py -a cron "*/30 * * * *"
 To deploy an action and request automatically a single execution via the nuvolaris Scheduler issue a command
 
 ```
-nuv action deploy repeated-action repeated-action.py -a autoexec true
+nuv action create repeated-action repeated-action.py -a autoexec true
 ```
 
 ### Remarks
